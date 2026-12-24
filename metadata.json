@@ -1,0 +1,6 @@
+{
+  "name": "KilitTaş",
+  "description": "Mühürlü köprü mekaniği, altın kilit zincirleri ve mimari taş estetiğiyle tasarlanmış özgün Sudoku oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
